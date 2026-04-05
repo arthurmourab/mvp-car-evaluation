@@ -34,7 +34,7 @@ a uma aplicação web full stack desenvolvida com Flask.
 
 ### 1. Clonar o repositório
 ```bash
-git clone https://github.com/SEU_USUARIO/mvp-car-evaluation.git
+git clone https://github.com/arthurmourab/mvp-car-evaluation.git
 cd mvp-car-evaluation
 ```
 
