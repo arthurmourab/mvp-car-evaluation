@@ -26,7 +26,7 @@ a uma aplicação web full stack desenvolvida com Flask.
 ├── app.py                   # Back-end Flask
 ├── test_model.py            # Testes automatizados (PyTest)
 ├── requirements.txt         # Dependências do projeto
-├── notebook_machine_learning.ipynb  # Notebook com o processo de ML
+├── relatorio_machine_learning.ipynb  # Notebook com o processo de ML
 └── README.md
 ```
 
