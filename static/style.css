@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    max-width: 520px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+    font-size: 1.6rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #1a1a2e;
+    font-size: 0.9rem;
+}
+
+label .hint {
+    font-weight: 400;
+    color: #888;
+    font-size: 0.8rem;
+}
+
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background-color: #fafafa;
+    color: #333;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+select:focus {
+    outline: none;
+    border-color: #4a90d9;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #4a90d9;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+.resultado {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.resultado h2 {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.resultado .classe {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.resultado-unacc { background-color: #fdecea; }
+.resultado-unacc .classe { color: #c0392b; }
+
+.resultado-acc { background-color: #fef9e7; }
+.resultado-acc .classe { color: #f39c12; }
+
+.resultado-good { background-color: #e8f8f5; }
+.resultado-good .classe { color: #27ae60; }
+
+.resultado-vgood { background-color: #ebf5fb; }
+.resultado-vgood .classe { color: #2980b9; }
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.75rem;
+    color: #aaa;
+}

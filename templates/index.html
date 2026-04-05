@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Carros — Classificador ML</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Avaliação de Carros</h1>
+    <p class="subtitle">Classificação baseada em Machine Learning (SVM)</p>
+
+    <form method="POST" action="/predict">
+        <div class="form-group">
+            <label>Preço de Compra <span class="hint">(buying)</span></label>
+            <select name="buying" required>
+                {% for opcao in opcoes['buying'] %}
+                <option value="{{ opcao }}"
+                        {% if dados and dados['buying'] == opcao %}selected{% endif %}>
+                {{ labels_opcoes['buying'][opcao] }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Custo de Manutenção <span class="hint">(maint)</span></label>
+            <select name="maint" required>
+                {% for opcao in opcoes['maint'] %}
+                <option value="{{ opcao }}"
+                        {% if dados and dados['maint'] == opcao %}selected{% endif %}>
+                {{ labels_opcoes['maint'][opcao] }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Número de Portas <span class="hint">(doors)</span></label>
+            <select name="doors" required>
+                {% for opcao in opcoes['doors'] %}
+                <option value="{{ opcao }}"
+                        {% if dados and dados['doors'] == opcao %}selected{% endif %}>
+                {{ labels_opcoes['doors'][opcao] }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Capacidade de Passageiros <span class="hint">(persons)</span></label>
+            <select name="persons" required>
+                {% for opcao in opcoes['persons'] %}
+                <option value="{{ opcao }}"
+                        {% if dados and dados['persons'] == opcao %}selected{% endif %}>
+                {{ labels_opcoes['persons'][opcao] }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Tamanho do Porta-malas <span class="hint">(lug_boot)</span></label>
+            <select name="lug_boot" required>
+                {% for opcao in opcoes['lug_boot'] %}
+                <option value="{{ opcao }}"
+                        {% if dados and dados['lug_boot'] == opcao %}selected{% endif %}>
+                {{ labels_opcoes['lug_boot'][opcao] }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Nível de Segurança <span class="hint">(safety)</span></label>
+            <select name="safety" required>
+                {% for opcao in opcoes['safety'] %}
+                <option value="{{ opcao }}"
+                        {% if dados and dados['safety'] == opcao %}selected{% endif %}>
+                {{ labels_opcoes['safety'][opcao] }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <button type="submit">Classificar Carro</button>
+    </form>
+
+    {% if resultado %}
+    <div class="resultado resultado-{{ classe }}">
+        <h2>Resultado da Classificação:</h2>
+        <p class="classe">{{ resultado }}</p>
+    </div>
+    {% endif %}
+
+    <p class="footer">
+        Modelo SVM treinado com o dataset Car Evaluation — UCI ML Repository
+    </p>
+</div>
+</body>
+</html>
