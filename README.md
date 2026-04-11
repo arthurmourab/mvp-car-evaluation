@@ -62,6 +62,9 @@ Acesse no navegador: http://localhost:5000
 pytest test_model.py -v
 ```
 
+## Notebook no Google Colab
+[Link para Google Colab](https://colab.research.google.com/drive/1RDnesCyP_UBcghUrmJEgNX4kpQm2PbqL?usp=sharing)
+
 ## Vídeo de Demonstração
 
-[Link para o vídeo](INSERIR_LINK_AQUI)
+[Link para o vídeo](https://drive.google.com/file/d/1EpGKtqV6zFxJYEvgopFuTEUTAwWynaTS/view?usp=sharing)
